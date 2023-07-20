@@ -12,5 +12,5 @@
 - [[ Scheme | Scheme ]]
 
 ## API
-- [[ Postman || PostMan ]]
+- [[ Postman || Postman ]]
 - [[ Swagger || Swagger ]]
