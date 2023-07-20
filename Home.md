@@ -53,8 +53,3 @@
     - status name 제한은 50자이다.
 - **컬럼 삭제 API**
     - statusId로 삭제한다.
-<br>
-
-## 백로그
-
-- [노션 문서](https://www.notion.so/84ce9942aee844aeb70fd10200a0303a?v=0f8ee5b48d214d62a29e32a90a443529&pvs=4)
