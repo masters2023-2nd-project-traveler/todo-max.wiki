@@ -8,5 +8,3 @@
 ## 💾 DB
 - [[ ERD | ERD ]]
 - [[ Scheme | Scheme ]]
-- [[ INSERT 쿼리 | INSERT 쿼리 ]]
-- [[ 테이블 데이터 | 테이블 데이터 ]]
