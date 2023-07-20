@@ -14,3 +14,4 @@
 ## 📓 API
 - [[ Postman | Postman ]]
 - [[ Swagger | Swagger ]]
+- [[ Status | Status ]]
