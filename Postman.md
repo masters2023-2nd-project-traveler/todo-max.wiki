@@ -1,1 +1,3 @@
 - https://documenter.getpostman.com/view/26597299/2s946bAu7a
+- Post ("/api/process") `컬럼 생성 시`
+    - response로 `processId` 반환 값 추가
